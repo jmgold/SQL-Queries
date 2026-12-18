@@ -46,6 +46,7 @@ FROM (
 
   WHERE f.acct_unit = {{accounting_unit}}
     AND f.fund_type = 'fbal'
+    AND fp.is_active = true
 
   ORDER BY 1
 )a
